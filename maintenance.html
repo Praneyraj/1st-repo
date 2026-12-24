@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Under Maintenance | By Order of the Peaky Blinders</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Special+Elite&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(8, 10, 10, 0.88), rgba(8, 10, 10, 0.94)),
+        url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?q=80&w=1920");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #e5dfd1;
+    font-family: 'Cinzel', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Vintage film texture */
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 3px,
+        rgba(255,255,255,0.015) 4px
+    );
+    pointer-events: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    padding: 60px 30px;
+    border: 1px solid rgba(191, 157, 93, 0.45);
+    background: rgba(12, 14, 13, 0.75);
+    box-shadow: 0 0 50px rgba(0,0,0,0.8);
+    position: relative;
+    z-index: 1;
+}
+
+.top-line {
+    width: 100px;
+    height: 2px;
+    background: #b99a5b;
+    margin: 0 auto 30px;
+}
+
+.brand {
+    font-size: 15px;
+    letter-spacing: 9px;
+    color: #b99a5b;
+    margin-bottom: 35px;
+}
+
+h1 {
+    font-size: clamp(38px, 7vw, 76px);
+    font-weight: 700;
+    letter-spacing: 5px;
+    line-height: 1.2;
+    color: #e9e1d0;
+    text-shadow: 3px 3px 8px #000;
+}
+
+h1 span {
+    color: #b99a5b;
+}
+
+.subtitle {
+    font-family: 'Special Elite', cursive;
+    font-size: 19px;
+    letter-spacing: 3px;
+    color: #b99a5b;
+    margin-top: 22px;
+}
+
+.divider {
+    width: 65px;
+    height: 1px;
+    background: #b99a5b;
+    margin: 35px auto;
+}
+
+.message {
+    font-family: 'Special Elite', cursive;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #c7c1b4;
+    max-width: 580px;
+    margin: auto;
+}
+
+.status {
+    margin-top: 35px;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #b99a5b;
+}
+
+.status::before {
+    content: "●";
+    color: #b99a5b;
+    margin-right: 12px;
+    animation: blink 1.5s infinite;
+}
+
+.quote {
+    margin-top: 45px;
+    font-family: 'Special Elite', cursive;
+    font-size: 15px;
+    color: #918b7e;
+    font-style: italic;
+}
+
+.footer {
+    margin-top: 45px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #756f63;
+}
+
+.bottom-line {
+    width: 100px;
+    height: 2px;
+    background: #b99a5b;
+    margin: 30px auto 0;
+}
+
+@keyframes blink {
+    50% { opacity: 0.2; }
+}
+
+@media(max-width: 600px) {
+    .container {
+        padding: 45px 20px;
+    }
+
+    .brand {
+        letter-spacing: 5px;
+        font-size: 12px;
+    }
+
+    .message {
+        font-size: 14px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top-line"></div>
+
+    <div class="brand">SHELBY COMPANY LIMITED</div>
+
+    <h1>UNDER<br><span>MAINTENANCE</span></h1>
+
+    <div class="subtitle">
+        BY ORDER OF THE PEAKY BLINDERS
+    </div>
+
+    <div class="divider"></div>
+
+    <p class="message">
+        We're making a few changes behind the scenes.
+        Our operations are temporarily suspended while
+        we prepare something better.
+        <br><br>
+        Don't go anywhere. We'll be back before you know it.
+    </p>
+
+    <div class="status">
+        SYSTEM UNDER MAINTENANCE
+    </div>
+
+    <div class="quote">
+        "In the bleak midwinter..."
+    </div>
+
+    <div class="footer">
+        BIRMINGHAM · EST. 1919
+    </div>
+
+    <div class="bottom-line"></div>
+
+</div>
+
+</body>
+</html>
